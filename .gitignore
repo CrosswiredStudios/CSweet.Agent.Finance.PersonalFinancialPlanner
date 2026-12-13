@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+.artifacts/
+artifacts/
+publish/
+*.csab
+*.csab.sha256
+*.nupkg
+__pycache__/
+.vs/
+.env

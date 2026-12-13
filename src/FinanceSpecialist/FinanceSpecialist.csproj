@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>0.1.2</Version>
+    <PackageId>com.csweet.finance.personal-financial-planner</PackageId>
+    <RepositoryUrl>https://github.com/CrosswiredStudios/CSweet.Agent.Finance.PersonalFinancialPlanner</RepositoryUrl>
+    <Authors>C-Sweet</Authors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="../../csweet-plugin.json" Link="csweet-plugin.json" CopyToOutputDirectory="PreserveNewest" Pack="true" PackagePath="contentFiles/any/net10.0/" />
+    <Content Include="../../assets/branding/portrait-v1.jpg" Link="assets/branding/portrait-v1.jpg" CopyToOutputDirectory="PreserveNewest" Pack="true" PackagePath="contentFiles/any/net10.0/assets/branding/" />
+    <PackageReference Include="CSweet.Agent.SDK" Version="5.56.0"/>
+  </ItemGroup>
+</Project>
