@@ -9,7 +9,7 @@ public sealed record SpecialistIdentity(string Id);
 public sealed class ReviewAgent(SpecialistIdentity identity) : CSweetAgentBase
 {
     public override string AgentId=>identity.Id;
-    public override string Version=>"0.1.2";
+    public override string Version=>"0.2.0";
 
     public override async Task HandleEventAsync(AgentEventEnvelope message,AgentRuntimeContext c,CancellationToken token)
     {
